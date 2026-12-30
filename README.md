@@ -1,17 +1,10 @@
-# Mori · a little buddy for big days
+# Mori
 
-The October 29 design revision gives Mori a quieter ivory/sage landing page, a softer desk-friendly silhouette, interactive shell previews, and a flat heel with rear USB-C in the hardware study. The page focuses on the working browser demo and prototype updates; speculative accessory pricing and unbuilt memory features have been removed.
+A pixel companion for your desk. Try a focus session, explore the pocket device concept or open the voice and text workspace.
 
-See [the current hardware build brief](docs/HARDWARE_BUILD_BRIEF.md) for the USB-first architecture, component candidates, controls, device-service work, mechanical checks, and prototype gates. The model is an illustrative concept, **not fit-validated CAD or a production BOM**. Battery, motion and haptics remain later-stage provisions in the explorer.
+[Open Mori](https://mori-drab.vercel.app) · [Run locally](#run-locally) · [Hardware brief](docs/HARDWARE_BUILD_BRIEF.md)
 
-[Live site](https://mori-drab.vercel.app) · [GitHub repository (private)](https://github.com/HohJD/mori)
-
-A quiet **voice and text workspace for AI**. One screen, one pixel Mori, three
-provider choices, and a place to talk or type. Warm ivory/forest by day,
-charcoal/lime by night. The detailed pocket-device **design concept** and local
-companion/focus ritual live in their own views, not below a long marketing page.
-The live URL above is the published site; local changes appear there only after
-an owner-authorized deployment.
+The browser experience works independently of the proposed hardware. The USB-first model is a design study. Physical fit, battery life and haptics still need validation.
 
 **AI needs owner unlock and a configured server route.** The linked Vercel
 project has verified **OpenAI `openai/gpt-5.4-nano` through AI Gateway using its
@@ -389,8 +382,7 @@ docs/AI_CONNECTIONS.md     Private owner setup, API behavior, limitations
 `MORI-product-hardware-and-YC-research.md` and `MORI-hardware-concept.svg`
 are original planning references, not shipped product promises. The current
 voice-first mission supersedes their older focus-first recommendation without
-rewriting the original research. They can stay in a
-private source repository, but are excluded from Vercel uploads and builds.
+rewriting the original research. They are excluded from Vercel uploads and builds.
 
 The original `website/.git` was promoted to the repository root, preserving
 commit `0a9b100`. The old built page remains available in that history.
